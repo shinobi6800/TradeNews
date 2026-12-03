@@ -1,6 +1,6 @@
 # TradeNews
 
-I built TradeNews as a focused workspace for following the forex market. It brings price charts, market news, and the economic calendar together in a clean, monochrome interface.
+I built TradeNews as a focused workspace for following the forex market. It brings price charts, market news, and the economic calendar together in a clean, monochrome interface. 
 
 ![TradeNews market overview](./public/tradenews-overview.png)
 
