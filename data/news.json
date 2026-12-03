@@ -1,0 +1,47 @@
+[
+  {
+    "id": "dollar-data-watch",
+    "category": "Macro watch",
+    "title": "Dollar traders turn to services data for the next catalyst",
+    "summary": "The dollar held a narrow range as markets weighed a resilient growth picture against the possibility of slower hiring.",
+    "time": "12 min ago",
+    "symbols": ["USD", "EUR/USD"],
+    "sentiment": "neutral"
+  },
+  {
+    "id": "euro-range",
+    "category": "FX analysis",
+    "title": "Euro steadies near the top of its weekly range",
+    "summary": "EUR/USD buyers defended the 1.0800 area, keeping attention on near-term resistance and the next euro-area data releases.",
+    "time": "38 min ago",
+    "symbols": ["EUR", "EUR/USD"],
+    "sentiment": "positive"
+  },
+  {
+    "id": "yen-watch",
+    "category": "Central banks",
+    "title": "Yen volatility cools as traders reassess policy signals",
+    "summary": "A calmer session in rates has eased pressure on the yen, while positioning remains sensitive to any change in central-bank guidance.",
+    "time": "1 hr ago",
+    "symbols": ["JPY", "USD/JPY"],
+    "sentiment": "neutral"
+  },
+  {
+    "id": "sterling-focus",
+    "category": "Market pulse",
+    "title": "Sterling finds support ahead of a busy UK speaker calendar",
+    "summary": "GBP/USD traded mixed in early dealing, with investors looking for clues on the path of policy and domestic demand.",
+    "time": "2 hrs ago",
+    "symbols": ["GBP", "GBP/USD"],
+    "sentiment": "positive"
+  },
+  {
+    "id": "aussie-risk",
+    "category": "Currencies",
+    "title": "Aussie outperforms as risk appetite improves",
+    "summary": "The Australian dollar edged higher alongside firmer regional equities, though upcoming trade figures could reset the short-term tone.",
+    "time": "3 hrs ago",
+    "symbols": ["AUD", "AUD/USD"],
+    "sentiment": "positive"
+  }
+]

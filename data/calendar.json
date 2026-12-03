@@ -1,0 +1,90 @@
+[
+  {
+    "id": "us-jobless-claims",
+    "date": "2026-12-02",
+    "time": "8:30 AM",
+    "currency": "USD",
+    "event": "Initial Jobless Claims",
+    "impact": "high",
+    "forecast": "221K",
+    "previous": "218K",
+    "actual": "—"
+  },
+  {
+    "id": "eur-retail-sales",
+    "date": "2026-12-02",
+    "time": "10:00 AM",
+    "currency": "EUR",
+    "event": "Retail Sales m/m",
+    "impact": "medium",
+    "forecast": "0.3%",
+    "previous": "-0.2%",
+    "actual": "—"
+  },
+  {
+    "id": "us-services-pmi",
+    "date": "2026-12-03",
+    "time": "9:45 AM",
+    "currency": "USD",
+    "event": "S&P Global Services PMI",
+    "impact": "high",
+    "forecast": "55.1",
+    "previous": "54.8",
+    "actual": "—"
+  },
+  {
+    "id": "boe-speech",
+    "date": "2026-12-03",
+    "time": "11:15 AM",
+    "currency": "GBP",
+    "event": "BoE Governor Bailey Speaks",
+    "impact": "medium",
+    "forecast": "—",
+    "previous": "—",
+    "actual": "—"
+  },
+  {
+    "id": "japan-household-spending",
+    "date": "2026-12-03",
+    "time": "6:30 PM",
+    "currency": "JPY",
+    "event": "Household Spending y/y",
+    "impact": "medium",
+    "forecast": "1.2%",
+    "previous": "1.8%",
+    "actual": "—"
+  },
+  {
+    "id": "canada-employment",
+    "date": "2026-12-04",
+    "time": "8:30 AM",
+    "currency": "CAD",
+    "event": "Employment Change",
+    "impact": "high",
+    "forecast": "18.5K",
+    "previous": "14.2K",
+    "actual": "—"
+  },
+  {
+    "id": "eurozone-gdp",
+    "date": "2026-12-04",
+    "time": "5:00 AM",
+    "currency": "EUR",
+    "event": "Eurozone GDP q/q",
+    "impact": "high",
+    "forecast": "0.2%",
+    "previous": "0.2%",
+    "actual": "—"
+  },
+  {
+    "id": "australia-trade",
+    "date": "2026-12-04",
+    "time": "7:30 PM",
+    "currency": "AUD",
+    "event": "Trade Balance",
+    "impact": "low",
+    "forecast": "6.1B",
+    "previous": "6.5B",
+    "actual": "—"
+  }
+]

@@ -1,0 +1,9 @@
+.next/
+node_modules
+*.tsbuildinfo
+.env*
+!.env.example
+out/
+coverage/
+npm-debug.log*
+.DS_Store
